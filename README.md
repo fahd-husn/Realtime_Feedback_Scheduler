@@ -1,2 +1,3 @@
 # Realtime_Feedback_Scheduler
 Python CLI CPU scheduler simulator combining Preemptive SRTF (Q0), Round Robin (Q1), and FCFS (Q2) with slack promotion, quantum demotion, aging, and ASCII Gantt charts.
+Real-Time Feedback Scheduler is an interactive Python CLI simulator that models a three-queue OS CPU scheduler combining Preemptive SRTF (Queue 0), Round Robin (q = 4 ms, Queue 1), and FCFS (Queue 2). It supports dynamic slack-based deadline promotion, quantum demotion, starvation-preventing aging, step-back/editable workload setup, live scheduling logs, performance KPIs (ATAT, AWT, ART, context switches, deadline miss rate), and ASCII Gantt charts.
